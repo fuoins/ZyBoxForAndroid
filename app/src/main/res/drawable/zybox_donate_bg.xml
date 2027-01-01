@@ -1,10 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- ZyBox: 捐赠按钮纯色背景 -->
+<!-- ZyBox: 捐赠按钮渐变背景 -->
 <ripple xmlns:android="http://schemas.android.com/apk/res/android"
     android:color="#33FFFFFF">
     <item>
         <shape android:shape="rectangle">
-            <solid android:color="#FF7EA7" />
+            <gradient
+                android:angle="0"
+                android:endColor="#FF6B9D"
+                android:startColor="#FF8FB1" />
             <corners android:radius="20dp" />
         </shape>
     </item>

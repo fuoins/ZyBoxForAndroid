@@ -1,8 +1,8 @@
 <resources>
     <!-- Base application theme. -->
     <style name="Theme.SagerNet" parent="Theme.MaterialComponents.DayNight.NoActionBar">
-        <!-- ZyBox UI：柔和浅色纯色背景（渐变移除后改用 zybox_bg 纯色） -->
-        <item name="android:windowBackground">@color/zybox_bg</item>
+        <!-- ZyBox UI 3.0：柔和浅色背景 -->
+        <item name="android:windowBackground">@drawable/bg_gradient_mesh</item>
         <item name="android:colorBackground">@color/zybox_bg</item>
         <item name="android:statusBarColor">?attr/colorPrimary</item>
         <!-- ZyBox UI 3.0: 沉浸细节 —— 隐藏滚动条 / 去分隔线 / 去边缘光晕 -->
@@ -16,8 +16,6 @@
         <item name="colorPrimary">@color/zybox_primary</item>
         <item name="colorPrimaryDark">@color/zybox_primary_dark</item>
         <item name="colorAccent">@color/material_blue_accent_400</item>
-        <!-- ZyBox UI 5.0: 柔白卡面，去死白劣质感 -->
-        <item name="colorSurface">@color/zybox_surface</item>
 
         <item name="colorMaterial100">@color/material_blue_100</item>
         <item name="colorMaterial300">@color/material_blue_300</item>
@@ -69,8 +67,6 @@
         <item name="colorPrimary">@color/zybox_primary</item>
         <item name="colorPrimaryDark">@color/zybox_primary_dark</item>
         <item name="colorAccent">@color/material_blue_accent_400</item>
-        <!-- ZyBox UI 5.0: 柔白卡面，去死白劣质感 -->
-        <item name="colorSurface">@color/zybox_surface</item>
 
         <item name="colorMaterial100">@color/material_blue_100</item>
         <item name="colorMaterial300">@color/material_blue_300</item>
@@ -128,12 +124,9 @@
         <item name="cornerSize">16dp</item>
     </style>
 
-    <!-- ZyBox UI 5.0: 卡片材质 —— 柔和阴影 + 大圆角，去纯色堆砌感 -->
     <style name="Widget.MaterialComponents.CardView.ZyBox" parent="Widget.MaterialComponents.CardView">
-        <item name="cardCornerRadius">18dp</item>
-        <item name="cardElevation">1dp</item>
-        <item name="strokeWidth">0.5dp</item>
-        <item name="strokeColor">@color/zybox_card_stroke_soft</item>
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">2dp</item>
     </style>
 
     <style name="Widget.MaterialComponents.Button.ZyBox" parent="Widget.MaterialComponents.Button">
