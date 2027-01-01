@@ -2464,13 +2464,17 @@ class ConfigurationFragment @JvmOverloads constructor(
                     reloadProfiles()
                     return
                 }
-                configurationIdList.clear()
                 val lower = name.lowercase()
-                configurationIdList.addAll(configurationList.filter {
-                    it.value.displayName().lowercase().contains(lower) ||
-                            it.value.displayType().lowercase().contains(lower) ||
-                            it.value.displayAddress().lowercase().contains(lower)
-                }.keys)
+                // ZyBox: 基于当前列表顺序（configurationIdList，已按当前排序方式排好）过滤，
+                // 搜索结果跟随排序与外观里的排序（原始 / 名称 / 延时），不再按 HashMap 默认序显示
+                val currentIds = ArrayList(configurationIdList)
+                configurationIdList.clear()
+                configurationIdList.addAll(currentIds.filter { id ->
+                    val entity = configurationList[id] ?: return@filter false
+                    entity.displayName().lowercase().contains(lower) ||
+                            entity.displayType().lowercase().contains(lower) ||
+                            entity.displayAddress().lowercase().contains(lower)
+                })
                 notifyDataSetChanged()
             }
 

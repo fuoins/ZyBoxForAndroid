@@ -62,6 +62,7 @@ class ZyBoxOptimizationFragment : ToolbarFragment(R.layout.layout_zybox_optimiza
         OptGroup(
             "搜索持久化", listOf(
                 "搜索保持" to "搜索后进入节点编辑、分组设置等页面再返回，搜索关键词与筛选结果自动保持，无需重新输入搜索。",
+                "搜索跟随排序" to "搜索结果按当前排序方式（原始 / 名称 / 延时）显示，切换排序后重新搜索立即生效。",
             )
         ),
         OptGroup(
